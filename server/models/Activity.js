@@ -1,0 +1,3 @@
+import mongoose from 'mongoose'
+const schema=new mongoose.Schema({visitorId:{type:String,required:true,index:true},sessionId:{type:String,default:''},projectNumber:{type:String,default:''},projectName:{type:String,default:''},event:{type:String,required:true,enum:['page_view','project_open','project_heartbeat','project_close','source_click','click','sign_in']},durationSeconds:{type:Number,min:0,max:86400,default:0},page:{type:String,default:''},label:{type:String,default:''},createdAt:{type:Date,default:Date.now,index:true}},{versionKey:false})
+export default mongoose.model('Activity',schema)

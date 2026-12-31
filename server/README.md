@@ -1,0 +1,1 @@
+Backend configuration and setup are documented in the repository root README.md.

@@ -1,0 +1,3 @@
+import mongoose from 'mongoose'
+const schema=new mongoose.Schema({visitorId:{type:String,required:true,unique:true,index:true},name:{type:String,trim:true,maxlength:100,default:''},email:{type:String,trim:true,lowercase:true,maxlength:254,default:''},country:{type:String,trim:true,default:''},district:{type:String,trim:true,default:''},consented:{type:Boolean,default:false},firstSeenAt:{type:Date,default:Date.now},lastSeenAt:{type:Date,default:Date.now}},{timestamps:true})
+export default mongoose.model('Visitor',schema)
